@@ -6,9 +6,26 @@
   <meta name="description" content="Discover delicious shakes, refreshing teas and a welcoming nutrition community at Eat Right Nutrition Center.">
   <meta name="theme-color" content="#17382d">
   <title>Eat Right Nutrition Center | Feel Good. Live Better.</title>
+
+  <!-- Social sharing preview. Add og:url and og:image once the live domain and an approved image exist. -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_CA">
+  <meta property="og:site_name" content="Eat Right Nutrition Center">
+  <meta property="og:title" content="Eat Right Nutrition Center | Feel Good. Live Better.">
+  <meta property="og:description" content="Discover delicious shakes, refreshing teas and a welcoming nutrition community at Eat Right Nutrition Center.">
+
+  <!-- Placeholder favicon (site colours). Replace with the business's own logo/icon when available. -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2317382d'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Georgia,serif' font-size='30' font-weight='700' fill='%23c5a66a'%3EER%3C/text%3E%3C/svg%3E">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Hero photo is a CSS background, so preload the size each breakpoint will use (must match css/style.css). -->
+  <link rel="preload" as="image" media="(min-width: 651px)" href="https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&amp;fit=crop&amp;w=2000&amp;q=85">
+  <link rel="preload" as="image" media="(max-width: 650px)" href="https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&amp;fit=crop&amp;w=1100&amp;q=80">
+
   <!--
     Site copy and layout are original for Eat Right Nutrition Center.
     Photos are sourced from Unsplash image URLs; retain a record of the image URLs
@@ -19,18 +36,24 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to main content</a>
   <div class="announcement">A fresher way to feel your best</div>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="logo" href="#home" aria-label="Eat Right Nutrition Center home">EAT RIGHT<span>NUTRITION CENTER</span></a>
-      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="navigation">☰</button>
+      <a class="logo" href="#home" aria-label="Eat Right Nutrition Center home">EAT RIGHT <span>NUTRITION CENTER</span></a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="navigation"><span class="menu-icon" aria-hidden="true"></span></button>
       <nav class="nav" id="navigation" aria-label="Main navigation">
-        <a href="#home">HOME</a><a href="#menu">WHAT WE OFFER</a><a href="#about">OUR STORY</a><a href="#products">HERBALIFE®</a><a href="#dos">WHAT WE DO</a><a href="#contact" class="button">VISIT OUR CLUB</a>
+        <a href="#home">Home</a>
+        <a href="#menu">What we offer</a>
+        <a href="#about">Our story</a>
+        <a href="#dos">What we do</a>
+        <a href="#products">Herbalife®</a>
+        <a href="#contact" class="button">Visit our club</a>
       </nav>
     </div>
   </header>
 
-  <main>
+  <main id="main" tabindex="-1">
     <section class="hero" id="home">
       <div class="container">
         <div class="hero-content">
@@ -42,36 +65,36 @@
       </div>
     </section>
 
-    <section class="section" id="menu">
+    <section class="section" id="menu" aria-labelledby="menu-title">
       <div class="container">
         <div class="section-heading reveal">
           <p class="eyebrow">A taste of something good</p>
-          <h2>Find your new favourite</h2><div class="gold-line"></div>
+          <h2 id="menu-title">Find your new favourite</h2><div class="gold-line"></div>
           <p>A little something to brighten your day, whether you're popping in for a quick refresh or staying to connect.</p>
         </div>
         <div class="offerings">
           <article class="offering reveal">
-            <div class="offering-image"><img src="https://images.unsplash.com/photo-1577805947697-89e18249d767?auto=format&fit=crop&w=900&q=85" alt="Creamy blended drink topped for serving" loading="lazy"></div>
+            <div class="offering-image"><img src="https://images.unsplash.com/photo-1577805947697-89e18249d767?auto=format&amp;fit=crop&amp;w=900&amp;q=80" srcset="https://images.unsplash.com/photo-1577805947697-89e18249d767?auto=format&amp;fit=crop&amp;w=600&amp;q=80 600w, https://images.unsplash.com/photo-1577805947697-89e18249d767?auto=format&amp;fit=crop&amp;w=900&amp;q=80 900w" sizes="(max-width: 650px) 100vw, 380px" alt="Creamy blended drink topped for serving" loading="lazy" decoding="async"></div>
             <div class="offering-copy"><h3>Signature Shakes</h3><p>Explore a variety of delicious shake flavours and discover the one you'll come back for.</p></div>
           </article>
-          <article class="offering reveal">
-            <div class="offering-image"><img src="https://images.unsplash.com/photo-1556678757-b3a5b8c3e7f5?auto=format&fit=crop&w=900&q=85" alt="Refreshing iced tea with citrus and mint" loading="lazy"></div>
+          <article class="offering reveal reveal-delay-1">
+            <div class="offering-image"><img src="https://images.unsplash.com/photo-1556678757-b3a5b8c3e7f5?auto=format&amp;fit=crop&amp;w=900&amp;q=80" srcset="https://images.unsplash.com/photo-1556678757-b3a5b8c3e7f5?auto=format&amp;fit=crop&amp;w=600&amp;q=80 600w, https://images.unsplash.com/photo-1556678757-b3a5b8c3e7f5?auto=format&amp;fit=crop&amp;w=900&amp;q=80 900w" sizes="(max-width: 650px) 100vw, 380px" alt="Refreshing iced tea with citrus and mint" loading="lazy" decoding="async"></div>
             <div class="offering-copy"><h3>Refreshing Teas</h3><p>Bright, colourful and refreshing tea options to add a little lift to your day.</p></div>
           </article>
-          <article class="offering reveal">
-            <div class="offering-image"><img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=900&q=85" alt="Fresh ingredients arranged for a nourishing meal" loading="lazy"></div>
-            <div class="offering-copy"><h3>Nutrition & Community</h3><p>Discover our nutrition offerings, ask questions and connect with a friendly community.</p></div>
+          <article class="offering reveal reveal-delay-2">
+            <div class="offering-image"><img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&amp;fit=crop&amp;w=900&amp;q=80" srcset="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&amp;fit=crop&amp;w=600&amp;q=80 600w, https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&amp;fit=crop&amp;w=900&amp;q=80 900w" sizes="(max-width: 650px) 100vw, 380px" alt="Fresh ingredients arranged for a nourishing meal" loading="lazy" decoding="async"></div>
+            <div class="offering-copy"><h3>Nutrition &amp; Community</h3><p>Discover our nutrition offerings, ask questions and connect with a friendly community.</p></div>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="section about" id="about">
+    <section class="section about" id="about" aria-labelledby="about-title">
       <div class="container about-grid">
-        <div class="about-photo reveal"><img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=1200&q=85" alt="Colourful refreshing drinks ready to enjoy" loading="lazy"></div>
+        <div class="about-photo reveal"><img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" srcset="https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&amp;fit=crop&amp;w=700&amp;q=80 700w, https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&amp;fit=crop&amp;w=1200&amp;q=80 1200w" sizes="(max-width: 850px) 100vw, 560px" alt="Colourful refreshing drinks ready to enjoy" loading="lazy" decoding="async"></div>
         <div class="about-copy reveal">
           <p class="eyebrow">More than just a drink</p>
-          <h2>A place to connect, refresh & feel good.</h2>
+          <h2 id="about-title">A place to connect, refresh &amp; feel good.</h2>
           <p>At Eat Right Nutrition Center, we believe enjoying great drinks and connecting with positive people should be part of everyday life.</p>
           <p>Stop by, explore the menu, ask us what we're serving and enjoy a warm, welcoming atmosphere.</p>
           <a href="#contact" class="button">Come say hello</a>
@@ -79,75 +102,143 @@
       </div>
     </section>
 
-    <section class="section dos" id="dos">
+    <section class="section dos" id="dos" aria-labelledby="dos-title">
       <div class="container">
         <div class="section-heading reveal">
           <p class="eyebrow">A little about us</p>
-          <h2>What we do</h2><div class="gold-line"></div>
-          <p>Here are a few ways we aim to make every visit a good one. Update these descriptions to reflect your club's exact services.</p>
+          <h2 id="dos-title">What we do</h2><div class="gold-line"></div>
+          <p>Here are a few ways we aim to make every visit a good one.</p>
+          <!-- TODO (owner): confirm these four descriptions match the club's exact services. -->
         </div>
         <div class="dos-grid">
           <article class="do-card reveal"><span class="do-icon" aria-hidden="true">✦</span><div><h3>Make delicious drinks</h3><p>Serve a selection of shakes and teas with options for guests to explore and enjoy.</p></div></article>
-          <article class="do-card reveal"><span class="do-icon" aria-hidden="true">♡</span><div><h3>Welcome everyone</h3><p>Create a friendly, comfortable space where guests feel at home and are greeted with a smile.</p></div></article>
+          <article class="do-card reveal reveal-delay-1"><span class="do-icon" aria-hidden="true">♡</span><div><h3>Welcome everyone</h3><p>Create a friendly, comfortable space where guests feel at home and are greeted with a smile.</p></div></article>
           <article class="do-card reveal"><span class="do-icon" aria-hidden="true">☼</span><div><h3>Share nutrition information</h3><p>Help guests learn about the products and nutrition options available at our club.</p></div></article>
-          <article class="do-card reveal"><span class="do-icon" aria-hidden="true">✧</span><div><h3>Build community</h3><p>Bring people together through good conversations, positive energy and a welcoming atmosphere.</p></div></article>
+          <article class="do-card reveal reveal-delay-1"><span class="do-icon" aria-hidden="true">✧</span><div><h3>Build community</h3><p>Bring people together through good conversations, positive energy and a welcoming atmosphere.</p></div></article>
         </div>
       </div>
     </section>
 
-    <section class="section" id="products">
+    <section class="section products" id="products" aria-labelledby="products-title">
       <div class="container about-grid">
         <div class="about-copy reveal">
           <p class="eyebrow">Products we serve</p>
-          <h2>Herbalife® products at our club.</h2>
+          <h2 id="products-title">Herbalife® products at our club.</h2>
           <p>Eat Right Nutrition Center offers selected Herbalife® products as part of our in-club menu. Visit us to ask about the options currently available.</p>
           <p>For ingredients, allergens, directions and product-specific information, please check the current product label and speak with our team.</p>
           <a class="button" href="#contact">Ask us in person</a>
         </div>
         <div class="about-photo reveal">
-          <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1200&q=85" alt="Fresh ingredients arranged for a balanced meal" loading="lazy">
+          <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" srcset="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&amp;fit=crop&amp;w=700&amp;q=80 700w, https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&amp;fit=crop&amp;w=1200&amp;q=80 1200w" sizes="(max-width: 850px) 100vw, 560px" alt="Fresh ingredients arranged for a balanced meal" loading="lazy" decoding="async">
         </div>
       </div>
-      <div class="container" style="margin-top:34px">
-        <p style="max-width:900px;margin:0 auto;color:var(--muted);font-size:.78rem;text-align:center">
+      <div class="container">
+        <p class="legal-note">
           Herbalife® is a registered trademark of Herbalife International of America, Inc. Eat Right Nutrition Center is independently operated and is not the official Herbalife corporate website.
         </p>
       </div>
     </section>
 
-    <section class="section gallery">
+    <section class="section gallery" id="gallery" aria-labelledby="gallery-title">
       <div class="container">
         <div class="section-heading reveal">
           <p class="eyebrow">A peek inside our world</p>
-          <h2>Good things are happening here</h2><div class="gold-line"></div>
-          <p>Swap these sample photos for your own drinks, team, space and community moments.</p>
+          <h2 id="gallery-title">Good things are happening here</h2><div class="gold-line"></div>
+          <p>A little inspiration for your next visit.</p>
+          <!-- TODO (owner): these are sample Unsplash photos (several repeat earlier images). Replace with your own drinks, team, space and community photos. -->
         </div>
         <div class="gallery-grid">
-          <figure class="reveal"><img src="https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=1100&q=85" alt="A colourful smoothie drink" loading="lazy"><figcaption>Freshly made favourites</figcaption></figure>
-          <figure class="reveal reveal-delay-1"><img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=800&q=85" alt="Refreshing drinks on a table" loading="lazy"><figcaption>Something refreshing</figcaption></figure>
-          <figure class="reveal reveal-delay-2"><img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=85" alt="Fresh colourful food ingredients" loading="lazy"><figcaption>Feel-good inspiration</figcaption></figure>
-          <figure class="reveal reveal-delay-1"><img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=800&q=85" alt="Fresh ingredients arranged for a nourishing meal" loading="lazy"><figcaption>Fresh inspiration</figcaption></figure>
-          <figure class="reveal reveal-delay-2"><img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=800&q=85" alt="Fresh ingredients arranged on a table" loading="lazy"><figcaption>Explore our offerings</figcaption></figure>
+          <figure class="reveal"><img src="https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&amp;fit=crop&amp;w=1100&amp;q=80" srcset="https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&amp;fit=crop&amp;w=700&amp;q=80 700w, https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&amp;fit=crop&amp;w=1100&amp;q=80 1100w" sizes="(max-width: 650px) 100vw, 480px" alt="A colourful smoothie drink" loading="lazy" decoding="async"><figcaption>Freshly made favourites</figcaption></figure>
+          <figure class="reveal reveal-delay-1"><img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&amp;fit=crop&amp;w=800&amp;q=80" srcset="https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&amp;fit=crop&amp;w=450&amp;q=80 450w, https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&amp;fit=crop&amp;w=800&amp;q=80 800w" sizes="(max-width: 650px) 50vw, 300px" alt="Refreshing drinks on a table" loading="lazy" decoding="async"><figcaption>Something refreshing</figcaption></figure>
+          <figure class="reveal reveal-delay-2"><img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&amp;fit=crop&amp;w=800&amp;q=80" srcset="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&amp;fit=crop&amp;w=450&amp;q=80 450w, https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&amp;fit=crop&amp;w=800&amp;q=80 800w" sizes="(max-width: 650px) 50vw, 300px" alt="Fresh colourful food ingredients" loading="lazy" decoding="async"><figcaption>Feel-good inspiration</figcaption></figure>
+          <figure class="reveal reveal-delay-1"><img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&amp;fit=crop&amp;w=800&amp;q=80" srcset="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&amp;fit=crop&amp;w=450&amp;q=80 450w, https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&amp;fit=crop&amp;w=800&amp;q=80 800w" sizes="(max-width: 650px) 50vw, 300px" alt="Fresh ingredients arranged for a nourishing meal" loading="lazy" decoding="async"><figcaption>Fresh inspiration</figcaption></figure>
+          <figure class="reveal reveal-delay-2"><img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&amp;fit=crop&amp;w=800&amp;q=80" srcset="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&amp;fit=crop&amp;w=450&amp;q=80 450w, https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&amp;fit=crop&amp;w=800&amp;q=80 800w" sizes="(max-width: 650px) 50vw, 300px" alt="Fresh ingredients arranged on a table" loading="lazy" decoding="async"><figcaption>Explore our offerings</figcaption></figure>
         </div>
       </div>
     </section>
 
-    <section class="section visit">
+    <section class="section visit" id="visit" aria-labelledby="visit-title">
       <div class="container">
         <p class="eyebrow">Your next favourite spot</p>
-        <h2>Good drinks. Great company.</h2>
+        <h2 id="visit-title">Good drinks. Great company.</h2>
         <p>Whether you're stopping in for a shake, trying a refreshing tea or getting to know our nutrition community, we'd love to welcome you.</p>
         <a class="button light" href="#contact">Plan your visit</a>
       </div>
     </section>
 
-    <section class="section contact" id="contact">
-      <div class="container">
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
         <div class="contact-box reveal">
           <p class="eyebrow">We'd love to meet you</p>
-          <h2>Come visit us.</h2><div class="gold-line"></div>
+          <h2 id="contact-title">Come visit us.</h2><div class="gold-line"></div>
           <p>Come discover Eat Right Nutrition Center. We look forward to seeing you!</p>
-          <a class="button" href="https://maps.app.goo.gl/nvDHGiWxJS4HbExGA" target="_blank" rel="noopener noreferrer">Get directions</a>
+          <a class="button" href="https://maps.app.goo.gl/nvDHGiWxJS4HbExGA" target="_blank" rel="noopener noreferrer">Get directions<span class="visually-hidden"> (opens in a new tab)</span></a>
+
+          <!-- TODO (owner): add the confirmed street address, phone, email, opening hours and social links as new rows in this list. They have not been invented. -->
+          <ul class="contact-list">
+            <li><strong>In person</strong><span>Stop by and ask our team what we're serving.</span></li>
+            <li><strong>Online</strong><span>Send us a message using the form and tell us the best way to reach you.</span></li>
+          </ul>
+        </div>
+
+        <div class="enquiry reveal reveal-delay-1">
+          <h3 id="enquiry-title">Got a question? Ask us.</h3>
+          <p class="enquiry-intro">Tell us a little about what you're curious about and our team can follow up.</p>
+
+          <!--
+            HOW THIS FORM SENDS (see README, "Enquiry form setup"):
+            Put your form service address (or mailto:you@example.com) in data-endpoint below.
+            While it is empty, visitors see a polite "not switched on yet" message instead of a dead form.
+          -->
+          <form class="enquiry-form" id="enquiry-form" method="post" action="#" data-endpoint="" aria-labelledby="enquiry-title" novalidate>
+            <div class="field">
+              <label for="enq-name">Your name</label>
+              <input id="enq-name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="enq-email">Email</label>
+                <input id="enq-email" name="email" type="email" autocomplete="email" inputmode="email" required>
+              </div>
+              <div class="field">
+                <label for="enq-phone">Phone number <span class="optional">Optional</span></label>
+                <input id="enq-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel">
+              </div>
+            </div>
+
+            <fieldset class="field">
+              <legend>What are you curious about? <span class="optional">Choose any</span></legend>
+              <div class="choices">
+                <label class="choice"><input type="checkbox" name="interests" value="Shakes"><span>Shakes</span></label>
+                <label class="choice"><input type="checkbox" name="interests" value="Teas"><span>Teas</span></label>
+                <label class="choice"><input type="checkbox" name="interests" value="Nutrition information"><span>Nutrition information</span></label>
+                <label class="choice"><input type="checkbox" name="interests" value="Community and visiting"><span>Community &amp; visiting</span></label>
+              </div>
+            </fieldset>
+
+            <fieldset class="field">
+              <legend>Have you visited us before? <span class="optional">Optional</span></legend>
+              <div class="choices">
+                <label class="choice"><input type="radio" name="visited" value="First visit"><span>I'd be a first-timer</span></label>
+                <label class="choice"><input type="radio" name="visited" value="Visited before"><span>I've been before</span></label>
+                <label class="choice"><input type="radio" name="visited" value="Just curious"><span>Just curious for now</span></label>
+              </div>
+            </fieldset>
+
+            <div class="field">
+              <label for="enq-message">Your question <span class="optional">Optional</span></label>
+              <textarea id="enq-message" name="message" rows="4" maxlength="1000"></textarea>
+            </div>
+
+            <label class="consent">
+              <input type="checkbox" name="consent" value="yes" required>
+              <span>I agree that Eat Right Nutrition Center may contact me about this enquiry using the details I've provided.</span>
+            </label>
+            <!-- TODO (owner): add a link to your privacy policy here once it exists. -->
+
+            <button type="submit" class="button">Send my question</button>
+            <p class="form-status" id="enquiry-status" role="status" aria-live="polite"></p>
+          </form>
         </div>
       </div>
     </section>
@@ -155,7 +246,7 @@
 
   <footer>
     <div class="container">
-      <a class="logo" href="#home">EAT RIGHT<span>NUTRITION CENTER</span></a>
+      <a class="logo" href="#home">EAT RIGHT <span>NUTRITION CENTER</span></a>
       <p>Shakes • Teas • Nutrition • Community</p>
       <p>© <span id="year"></span> Eat Right Nutrition Center. All rights reserved.</p>
     </div>
